@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catering Template</title>
+
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome (Optional for icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Merienda" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Owl Carousel CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero-section">
+  
+<!-- Header -->
+<header class="custom-header">
+  <div class="header-container">
+
+    <!-- Mobile: Logo + Toggle -->
+    <div class="d-flex justify-content-between align-items-center bg-white p-2 d-lg-none">
+      <div class="logo-wrapper-mobile">
+        <img src="https://img.freepik.com/premium-vector/real-estate-logo-template_776708-851.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Techmayon Logo" class="logo">
+      </div>
+      <button class="btn p-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+        <i class="fas fa-bars toggle-icon"></i>
+      </button>
+    </div>
+
+    <!-- Top Bar (desktop only) -->
+    <div class="top-bar d-none d-lg-flex justify-content-between align-items-center px-3 py-1">
+      <div class="left-info">
+        <a href="mailto:info@techmayon.com">
+          <i class="fas fa-envelope"></i> info@techmayon.com
+        </a>
+        <a href="tel:+917094858696">
+          <i class="fas fa-phone"></i> +91 70948 58696
+        </a>
+      </div>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <!-- Desktop Logo -->
+    <div class="logo-wrapper d-none d-lg-block text-center">
+      <img src="https://img.freepik.com/premium-vector/real-estate-logo-template_776708-851.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Techmayon Logo" class="logo">
+    </div>
+
+    <!-- Desktop Navbar -->
+    <nav class="navbar navbar-expand-lg main-navbar d-none d-lg-flex">
+      <div class="collapse navbar-collapse justify-content-center">
+        <ul class="navbar-nav">
+
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="properties.html">Properties</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="offcanvas offcanvas-start d-lg-none" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <div class="logo-wrapper-mobile">
+          <img src="image/logo.avif" alt="Techmayon Logo" class="logo">
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body d-flex flex-column justify-content-between">
+
+        <!-- Menu -->
+        <ul class="navbar-nav mb-4">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Footer -->
+        <div class="mt-auto offcanvas-footer">
+          <div class="left-info mb-2">
+            <a href="mailto:info@techmayon.com">
+              <i class="fas fa-envelope"></i> info@techmayon.com
+            </a><br>
+            <a href="tel:+917094858696">
+              <i class="fas fa-phone"></i> +91 70948 58696
+            </a>
+          </div>
+
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</header>
+
+  <!-- Hero Content -->
+<div class="hero-content text-center text-white">
+
+  <h1 class="hero-title" data-aos="fade-up">
+    Find Your Dream Property — Built for Comfort & Growth
+  </h1>
+
+  <p class="hero-subtitle" data-aos="fade-up">
+    With years of expertise in real estate, we help you discover the perfect property — whether it’s a home, investment, or commercial space. From apartments and villas to premium plots, we deliver trusted solutions tailored to your needs.
+  </p>
+
+  <div class="text-center mt-4" data-aos="fade-up" data-aos-delay="500">
+    <a href="services.html" class="desBtn">
+      <strong>Explore Properties</strong>
+
+      <div id="container-stars">
+        <div id="stars"></div>
+      </div>
+
+      <div id="glow">
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+    </a>
+  </div>
+
+</div>
+</section>
+
+<section class="our-story-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Image & Badge -->
+      <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="200">
+        <div class="our-story-img">
+          <img src="https://img.freepik.com/premium-photo/stunning-contemporary-residential-complex-showcasing-modern-architecture-luxurious-living-spaces_1006547-10283.jpg" class="img-fluid story" alt="Real Estate">
+          
+          <div class="experience-badge" data-aos="zoom-in" data-aos-delay="400">
+            <span>10+</span>
+            Years of Experience
+          </div>
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div class="col-lg-6">
+        <div class="expertise-title" data-aos="fade-up" data-aos-delay="300">
+          <span>About Us</span>
+        </div>
+
+        <h2 class="our-story-title mb-3" data-aos="fade-up" data-aos-delay="400">
+          OUR STORY
+        </h2>
+
+        <p data-aos="fade-up" data-aos-delay="500">
+          With over a decade of experience in the real estate industry, we have built a reputation for delivering trusted property solutions with transparency and professionalism.
+        </p>
+
+        <p data-aos="fade-up" data-aos-delay="600">
+          What started as a small venture has grown into a reliable real estate network offering premium apartments, villas, and plots across prime locations.
+        </p>
+
+        <p data-aos="fade-up" data-aos-delay="700">
+          We have successfully helped hundreds of clients find their dream homes and investment opportunities, ensuring value, quality, and long-term growth.
+        </p>
+
+        <p data-aos="fade-up" data-aos-delay="800">
+          From property search to site visits and final documentation, we provide complete end-to-end support for a smooth and hassle-free experience.
+        </p>
+
+        <!-- Highlights -->
+        <div class="certifications">
+            <div class="cert-item" data-aos="fade-up" data-aos-delay="1000">
+    <i class="fas fa-check-circle"></i> Premium Properties in Prime Locations
+  </div>
+  <div class="cert-item" data-aos="fade-up" data-aos-delay="1100">
+    <i class="fas fa-check-circle"></i> End-to-End Property Assistance
+  </div>
+        </div>
+
+        <a href="services.html" class="btn-default mt-3" data-aos="fade-up" data-aos-delay="1200">
+          Explore Properties
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="Abi">
+<div class="container py-5">
+
+  <!-- Our Expertise Section -->
+  <div class="expertise-section" data-aos="fade-up" data-aos-delay="100">
+    <h2 class="expertise-title">Our Expertise</h2>
+    <h4 class="expertise-subtitle" data-aos="fade-up" data-aos-delay="200">
+      Properties We Offer
+    </h4>
+    <p class="expertise-text" data-aos="fade-up" data-aos-delay="300">
+      From dream homes to smart investments, we provide a wide range of real estate options tailored to your needs.
+    </p>
+  </div>
+
+  <div class="row g-4 mt-5">
+
+    <!-- Apartments -->
+    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+      <div class="event-card">
+        <img src="https://img.freepik.com/premium-photo/luxurious-villas-dubailand-stunning-modern-architecture_1278587-17033.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Apartments">
+        <h5>Apartments</h5>
+        <p>Modern living spaces with premium amenities.</p>
+        <a href="services.html" class="know-more">Know More</a>
+      </div>
+    </div>
+
+    <!-- Villas -->
+    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+      <div class="event-card">
+        <img src="https://img.freepik.com/premium-photo/karachi-luxurious-villas-top-selection_961875-168480.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Villas">
+        <h5>Villas</h5>
+        <p>Luxury independent homes designed for comfort.</p>
+        <a href="services.html" class="know-more">Know More</a>
+      </div>
+    </div>
+
+    <!-- Plots -->
+    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+      <div class="event-card">
+        <img src="https://img.freepik.com/premium-photo/aerial-view-agricultural-land-division-property-lines-farmland-planning-rural-landscape_1293074-117390.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Plots">
+        <h5>Plots</h5>
+        <p>Secure land investments in prime locations.</p>
+        <a href="services.html" class="know-more">Know More</a>
+      </div>
+    </div>
+
+    <!-- Commercial -->
+    <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+      <div class="event-card">
+        <img src="https://img.freepik.com/free-photo/modern-interior-lobby-with-uncommon-furniture_1262-3576.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Commercial Spaces">
+        <h5>Commercial Spaces</h5>
+        <p>Perfect properties for offices and businesses.</p>
+        <a href="services.html" class="know-more">Know More</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA -->
+  <div class="text-center mt-4" data-aos="fade-up" data-aos-delay="500">
+    <a href="services.html" class="desBtn">
+      <strong>Explore All Properties</strong>
+
+      <div id="container-stars">
+        <div id="stars"></div>
+      </div>
+
+      <div id="glow">
+        <div class="circle"></div>
+        <div class="circle"></div>
+      </div>
+    </a>
+  </div>
+
+</div>
+</div>
+
+
+
+<section class="catering-section">
+  <div class="bottom-shape"></div>
+  <div class="container catering-content">
+
+    <h2 class="mb-2" data-aos="fade-up" data-aos-delay="100">
+      Our Work Process
+    </h2>
+
+    <p class="mb-5" data-aos="fade-up" data-aos-delay="200">
+      A simple and transparent process to help you find and own your perfect property.
+    </p>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Step 1 -->
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="dish-card text-center">
+          <img src="https://img.freepik.com/premium-photo/concept-searching-house-property-with-hand-holding-magnifying-glass-concept-real-estate-search-house-hunting-property-exploration-home-discovery-finding-your-dream-home_918839-242375.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Property Search" class="dish-img">
+          <h4 class="mt-2">Property Search</h4>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="dish-card text-center">
+          <img src="https://static.wixstatic.com/media/005620_424e793df0764381a476fdccb838bbd3~mv2.jpeg/v1/fill/w_980,h_490,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/WhatsApp%20Image%202024-10-24%20at%204_07_14%20PM%20(2).jpeg" alt="Site Visit" class="dish-img">
+          <h4 class="mt-2">Site Visit</h4>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="dish-card text-center">
+          <img src="https://img.freepik.com/premium-photo/happy-coulpe-their-new-house-background_1010211-1674.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Documentation" class="dish-img">
+          <h4 class="mt-2">Documentation</h4>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="dish-card text-center">
+          <img src="https://img.freepik.com/premium-photo/business-businessman-man-office-meeting-agreement-contract-agent-real-estate-investment-client-property-deal-cooperation-support-partnership-mortgage-document_146105-103410.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Deal Closure" class="dish-img">
+          <h4 class="mt-2">Deal Closure</h4>
+        </div>
+      </div>
+
+    </div>
+
+    <a href="contact.html" data-aos="fade-up" data-aos-delay="500">
+      <button class="btn-default my-4" style="color:white !important;">
+        Book Site Visit
+      </button>
+    </a>
+
+  </div>
+</section>
+
+<section class="why-choose-section bg-white py-5">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+
+      <!-- Left Image -->
+      <div class="col-lg-2 text-center mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="100">
+        <img src="https://kingarchitect.dexignzone.com/react/demo/static/media/about1.726aeb5b.png" 
+             alt="Why Choose Us" class="img-fluid">
+      </div>
+
+      <!-- Right Content -->
+      <div class="col-lg-10">
+        <div class="expertises-sections mb-0" data-aos="fade-up" data-aos-delay="200">
+          <div class="expertise-title"><span>Why Choose Us</span></div>
+          <h2 class="expertise-subtitles">Your Trusted Real Estate Partner</h2>
+          <div class="expertises-texts">
+            We deliver reliable, transparent, and result-driven property solutions tailored to your needs.
+          </div>
+        </div>
+
+        <p class="description" data-aos="fade-up" data-aos-delay="300">
+          We are committed to helping you find the perfect property with complete transparency and professional guidance. 
+          From residential homes to commercial investments, our expert team ensures a smooth journey from property selection 
+          to final ownership. With verified listings, prime locations, and personalized support, we make real estate simple and secure.
+        </p>
+
+        <!-- Icon Row -->
+        <div class="row text-center mt-4">
+
+          <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+            <img src="https://cdn-icons-png.freepik.com/256/4569/4569504.png?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_white_label" style="width:50px;height:50px;">
+            <h5 class="mt-2">Verified Properties</h5>
+          </div>
+
+          <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="500">
+            <img src="https://cdn-icons-png.freepik.com/256/11948/11948318.png?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_white_labelimage/experience.png" style="width:50px;height:50px;">
+            <h5 class="mt-2">10+ Years Experience</h5>
+          </div>
+
+          <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="600">
+            <img src="https://cdn-icons-png.freepik.com/256/7245/7245113.png?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_white_label" style="width:50px;height:50px;">
+            <h5 class="mt-2">Full Support</h5>
+          </div>
+
+          <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="700">
+            <img src="https://cdn-icons-png.freepik.com/256/2066/2066264.png?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_white_label" style="width:50px;height:50px;">
+            <h5 class="mt-2">Best Deals</h5>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="intro-section">
+  <div class="image-layer"></div>
+  <div class="auto-container">
+    
+    <!-- Intro Title & Subtitle -->
+    <div class="section-title text-center justify-content-center mb-5">
+      <h3 class="text-light" data-wow-delay="0.2s">
+        <span>Where dreams meet the perfect property</span>
+      </h3>
+      <h2 class="text-light" data-wow-delay="0.4s">
+        Delivering trusted real estate solutions that turn investments into success
+      </h2>
+    </div>
+
+    <!-- Counter Section -->
+    <div id="book" class="fact-counter p-5">
+      <div class="row justify-content-center clearfix">
+
+        <!-- Projects -->
+        <div class="fact-block col-lg-2 col-md-4 col-sm-6 wow animate__fadeInUp" data-wow-delay="0.2s">
+          <div class="fact-count"><span class="count-text">200</span><i>+</i></div>
+          <div class="fact-title">Projects <br>Completed</div>
+        </div>
+
+        <!-- Campaigns -->
+        <div class="fact-block col-lg-2 col-md-4 col-sm-6 wow animate__fadeInUp" data-wow-delay="0.3s">
+          <div class="fact-count"><span class="count-text">5000</span><i>+</i></div>
+          <div class="fact-title">Campaigns <br>Executed</div>
+        </div>
+
+        <!-- Clients -->
+        <div class="fact-block col-lg-2 col-md-4 col-sm-6 wow animate__fadeInUp" data-wow-delay="0.4s">
+          <div class="fact-count"><span class="count-text">100</span><i>+</i></div>
+          <div class="fact-title">Happy <br>Clients</div>
+        </div>
+
+        <!-- Experience -->
+        <div class="fact-block col-lg-2 col-md-4 col-sm-6 wow animate__fadeInUp" data-wow-delay="0.5s">
+          <div class="fact-count"><span class="count-text">10</span><i>+</i></div>
+          <div class="fact-title">Years of <br>Experience</div>
+        </div>
+
+        <!-- Leads -->
+        <div class="fact-block col-lg-2 col-md-4 col-sm-6 wow animate__fadeInUp" data-wow-delay="0.6s">
+          <div class="fact-count"><span class="count-text">38246</span><i>+</i></div>
+          <div class="fact-title">Leads <br>Generated</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="container" id="Aq">
+  <div id="booking-form-section">
+    <div class="row">
+
+      <!-- Left: Form -->
+      <div class="col-lg-6 mb-4 text-center" data-aos="fade-up" data-aos-delay="100">
+        <h2 class="text-white mb-3">Book Site Visit</h2>
+
+        <p class="text-white">
+          Call us at 
+          <a href="tel:+917094858696" class="text-warning">+91 70948 58696</a> 
+          or fill out the form
+        </p>
+
+        <form id="siteVisitForm">
+
+          <div class="row g-3">
+
+            <!-- Name -->
+            <div class="col-md-6">
+              <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-6">
+              <input type="tel" name="phone" class="form-control" placeholder="Phone Number" required>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-6">
+              <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+            </div>
+
+            <!-- Date -->
+            <div class="col-md-6">
+              <input type="date" name="date" class="form-control" required>
+            </div>
+
+            <!-- Property Type -->
+            <div class="col-md-6">
+              <select name="property" class="form-control" required>
+                <option value="">Property Type</option>
+                <option>Apartment</option>
+                <option>Villa</option>
+                <option>Plot</option>
+              </select>
+            </div>
+
+            <!-- City -->
+            <div class="col-md-6">
+              <input type="text" name="city" class="form-control" placeholder="Preferred Location">
+            </div>
+
+            <!-- Message -->
+            <div class="col-12">
+              <textarea name="message" class="form-control" rows="3" placeholder="Your Requirement"></textarea>
+            </div>
+
+            <!-- Button -->
+            <div class="col-12">
+              <button type="submit" class="btn btn-default mt-4" style="color:#ffce53 !important;">
+                BOOK SITE VISIT
+              </button>
+            </div>
+
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="col-lg-6 text-center" data-aos="fade-up" data-aos-delay="200">
+        <div class="instagram-embed-wrapper">
+          <img src="https://img.freepik.com/free-photo/3d-rendering-house-model_23-2150799723.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80"
+               alt="Property Preview"
+               class="img-fluid rounded shadow"
+               style="max-height: 500px;">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<section class="py-5 bg-white" data-aos="fade-up">
+  <div class="container text-center">
+
+    <div class="expertise-sections centered mb-0">
+      <div class="expertise-title"><span>Customer Reviews</span></div>
+      <h2 class="expertise-subtitles">What Our Clients Say</h2>
+      <div class="expertise-texts" style="color:black;">
+        Hear from our happy clients about their property buying experience, trust, and successful investments with us.
+      </div>
+    </div>
+
+    <div class="owl-carousel owl-theme mt-5" data-aos="fade-up" data-aos-delay="200">
+
+      <!-- Review 1 -->
+      <div class="item">
+        <div class="card border-0 shadow-sm p-4">
+          <img src="https://randomuser.me/api/portraits/men/10.jpg" class="rounded-circle mx-auto mb-3 tea" width="70" height="70" />
+          <div class="fs-2 text-purple"><i class="fas fa-quote-left"></i></div>
+          <p class="my-3">
+            The team helped me find the perfect apartment within my budget. The process was smooth and completely transparent.
+          </p>
+          <h6 class="fw-bold text-purple">Santosh Kumar</h6>
+          <div class="fs-2 text-purple"><i class="fas fa-quote-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="item">
+        <div class="card border-0 shadow-sm p-4">
+          <img src="https://randomuser.me/api/portraits/men/20.jpg" class="rounded-circle mx-auto mb-3 tea" width="70" height="70" />
+          <div class="fs-2 text-purple"><i class="fas fa-quote-left"></i></div>
+          <p class="my-3">
+            Highly professional service! They guided me through every step and helped me invest in a great property.
+          </p>
+          <h6 class="fw-bold text-purple">Shankar Prasad</h6>
+          <div class="fs-2 text-purple"><i class="fas fa-quote-right"></i></div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="item">
+        <div class="card border-0 shadow-sm p-4">
+          <img src="https://randomuser.me/api/portraits/men/30.jpg" class="rounded-circle mx-auto mb-3 tea" width="70" height="70" />
+          <div class="fs-2 text-purple"><i class="fas fa-quote-left"></i></div>
+          <p class="my-3">
+            Excellent support and quick response. I was able to finalize my dream home without any hassle.
+          </p>
+          <h6 class="fw-bold text-purple">Akshay R</h6>
+          <div class="fs-2 text-purple"><i class="fas fa-quote-right"></i></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="main">
+  
+  <div class="expertise-sections centered mb-0">
+    <div class="expertise-title"><span>Recent Projects</span></div>
+    
+    <h2 class="expertise-subtitles">Properties We've Delivered</h2>
+    
+    <div class="expertise-texts">
+      Explore some of our successfully completed and ongoing real estate projects, showcasing quality construction, prime locations, and modern living spaces.
+    </div>
+  </div>
+
+  <div class="slider-wrapper">
+    <button class="nav-button prev-button">&#10094;</button>
+    
+    <div class="slider-track" id="sliderTrack">
+      <!-- Dynamic property cards will come here -->
+    </div>
+    
+    <button class="nav-button next-button">&#10095;</button>
+  </div>
+
+</div>
+
+<section class="footer-section" data-aos="fade-up" data-aos-duration="1000">
+  <div class="container footer-content">
+    
+    <!-- Left Menu -->
+    <div class="nav-links" data-aos="zoom-in" data-aos-delay="100">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="services.html">SERVICES</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="contact.html">CONTACT</a>
+    </div>
+
+    <!-- Center Box -->
+    <div class="footer-box" data-aos="fade-up" data-aos-delay="200">
+      <div class="footer-logo">
+        TECH<span>MAYON</span><br>
+        <small>Digital Solutions</small>
+      </div>
+
+      <p class="mt-3">
+        <i class="fas fa-map-marker-alt"></i> Coimbatore, India<br>
+
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:info@techmayon.com">info@techmayon.com</a><br>
+
+        <i class="fas fa-phone"></i>
+        <a href="tel:+917094858696">+91 70948 58696</a>
+      </p>
+
+      <a href="contact.html" class="btn-default text-light border-light" style="color:white !important">
+        Get a Quote
+      </a>
+    </div>
+
+    <!-- Right Social Links -->
+    <div class="social-links" data-aos="zoom-in" data-aos-delay="400">
+      <a href="#">FACEBOOK</a>
+      <a href="#">INSTAGRAM</a>
+      <a href="#">YOUTUBE</a>
+      <a href="#">LINKEDIN</a>
+      <a href="#">TWITTER</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Techmayon. All Rights Reserved
+  </div>
+</section>
+
+<!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+<script>
+  new WOW().init();
+</script>
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
