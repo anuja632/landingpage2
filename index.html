@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Catering Template</title>
+  <title>Landing Page Template</title>
 
   <!-- Bootstrap CSS CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -23,7 +23,19 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
+<!-- PRELOADER START -->
+<div id="preloader">
+  <div class="loader">
+    <div class="building">
+      <div class="windows">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <p class="loading-text">Loading Your Dream Home...</p>
+  </div>
+</div>
+<!-- PRELOADER END -->
 <!-- Hero Section -->
 <section class="hero-section">
   
@@ -70,27 +82,27 @@
         <ul class="navbar-nav">
 
           <li class="nav-item">
-            <a class="nav-link active" href="index.html">Home</a>
+            <a class="nav-link active" href="#home">Home</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="about.html">About Us</a>
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+
+          <!-- <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li> -->
+
+          <li class="nav-item">
+            <a class="nav-link" href="#properties">Properties</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="services.html">Services</a>
+            <a class="nav-link" href="#gallery">Gallery</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="properties.html">Properties</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="gallery.html">Gallery</a>
-          </li>
-
-          <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact</a>
+            <a class="nav-link" href="#contact">Contact</a>
           </li>
 
         </ul>
@@ -144,7 +156,7 @@
 </header>
 
   <!-- Hero Content -->
-<div class="hero-content text-center text-white">
+<div class="hero-content text-center text-white" id="home">
 
   <h1 class="hero-title" data-aos="fade-up">
     Find Your Dream Property — Built for Comfort & Growth
@@ -155,7 +167,7 @@
   </p>
 
   <div class="text-center mt-4" data-aos="fade-up" data-aos-delay="500">
-    <a href="services.html" class="desBtn">
+    <a href="#properties" class="desBtn">
       <strong>Explore Properties</strong>
 
       <div id="container-stars">
@@ -172,7 +184,7 @@
 </div>
 </section>
 
-<section class="our-story-section">
+<section class="our-story-section" id="about">
   <div class="container">
     <div class="row align-items-center">
 
@@ -224,7 +236,7 @@
   </div>
         </div>
 
-        <a href="services.html" class="btn-default mt-3" data-aos="fade-up" data-aos-delay="1200">
+        <a href="#" class="btn-default mt-3" data-aos="fade-up" data-aos-delay="1200">
           Explore Properties
         </a>
 
@@ -234,7 +246,7 @@
 </section>
 
 
-<div class="Abi">
+<div class="Abi" id="properties">
 <div class="container py-5">
 
   <!-- Our Expertise Section -->
@@ -256,7 +268,7 @@
         <img src="https://img.freepik.com/premium-photo/luxurious-villas-dubailand-stunning-modern-architecture_1278587-17033.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Apartments">
         <h5>Apartments</h5>
         <p>Modern living spaces with premium amenities.</p>
-        <a href="services.html" class="know-more">Know More</a>
+        <a href="#" class="know-more">Know More</a>
       </div>
     </div>
 
@@ -266,7 +278,7 @@
         <img src="https://img.freepik.com/premium-photo/karachi-luxurious-villas-top-selection_961875-168480.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Villas">
         <h5>Villas</h5>
         <p>Luxury independent homes designed for comfort.</p>
-        <a href="services.html" class="know-more">Know More</a>
+        <a href="#" class="know-more">Know More</a>
       </div>
     </div>
 
@@ -276,7 +288,7 @@
         <img src="https://img.freepik.com/premium-photo/aerial-view-agricultural-land-division-property-lines-farmland-planning-rural-landscape_1293074-117390.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Plots">
         <h5>Plots</h5>
         <p>Secure land investments in prime locations.</p>
-        <a href="services.html" class="know-more">Know More</a>
+        <a href="#" class="know-more">Know More</a>
       </div>
     </div>
 
@@ -286,7 +298,7 @@
         <img src="https://img.freepik.com/free-photo/modern-interior-lobby-with-uncommon-furniture_1262-3576.jpg?uid=R208066470&ga=GA1.1.1679070017.1753435898&semt=ais_hybrid&w=740&q=80" alt="Commercial Spaces">
         <h5>Commercial Spaces</h5>
         <p>Perfect properties for offices and businesses.</p>
-        <a href="services.html" class="know-more">Know More</a>
+        <a href="#" class="know-more">Know More</a>
       </div>
     </div>
 
@@ -294,7 +306,7 @@
 
   <!-- CTA -->
   <div class="text-center mt-4" data-aos="fade-up" data-aos-delay="500">
-    <a href="services.html" class="desBtn">
+    <a href="#" class="desBtn">
       <strong>Explore All Properties</strong>
 
       <div id="container-stars">
@@ -361,7 +373,7 @@
 
     </div>
 
-    <a href="contact.html" data-aos="fade-up" data-aos-delay="500">
+    <a href="#contact" data-aos="fade-up" data-aos-delay="500">
       <button class="btn-default my-4" style="color:white !important;">
         Book Site Visit
       </button>
@@ -482,8 +494,8 @@
 </section>
 
 <div class="container" id="Aq">
-  <div id="booking-form-section">
-    <div class="row">
+  <div id="booking-form-section" >
+    <div class="row" id="contact">
 
       <!-- Left: Form -->
       <div class="col-lg-6 mb-4 text-center" data-aos="fade-up" data-aos-delay="100">
@@ -623,7 +635,7 @@
 </section>
 
 
-<div class="main">
+<div class="main" id="gallery">
   
   <div class="expertise-sections centered mb-0">
     <div class="expertise-title"><span>Recent Projects</span></div>
@@ -652,12 +664,12 @@
     
     <!-- Left Menu -->
     <div class="nav-links" data-aos="zoom-in" data-aos-delay="100">
-      <a href="index.html">HOME</a>
-      <a href="about.html">ABOUT US</a>
-      <a href="services.html">SERVICES</a>
-      <a href="projects.html">PROJECTS</a>
-      <a href="gallery.html">GALLERY</a>
-      <a href="contact.html">CONTACT</a>
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT US</a>
+      <!-- <a href="services.html">SERVICES</a> -->
+      <a href="#properties">PROPERTIES</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#contact">CONTACT</a>
     </div>
 
     <!-- Center Box -->
@@ -677,7 +689,7 @@
         <a href="tel:+917094858696">+91 70948 58696</a>
       </p>
 
-      <a href="contact.html" class="btn-default text-light border-light" style="color:white !important">
+      <a href="#contact" class="btn-default text-light border-light" style="color:white !important">
         Get a Quote
       </a>
     </div>
@@ -716,5 +728,13 @@
   AOS.init();
 </script>
 <script src="js/script.js"></script>
+<script>
+  window.addEventListener("load", function () {
+    document.getElementById("preloader").style.opacity = "0";
+    setTimeout(() => {
+      document.getElementById("preloader").style.display = "none";
+    }, 500);
+  });
+</script>
 </body>
 </html>
