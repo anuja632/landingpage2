@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Edge Footer</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+/* ===== FOOTER ===== */
+.unique-footer{
+  background:#0d1b2a;
+  color:#fff;
+  padding:80px 20px 30px;
+  position:relative;
+  overflow:hidden;
+}
+
+/* CONTAINER */
+.uf-container{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+/* TITLE */
+.uf-title{
+  font-size:18px;
+  color:#d4af37;
+  margin-bottom:15px;
+}
+
+/* BRAND */
+.uf-brand h2{
+  font-size:24px;
+  color:#d4af37;
+}
+.uf-brand span{ color:#fff; }
+
+.uf-brand p{
+  color:#bbb;
+  margin:10px 0;
+}
+
+/* LINKS */
+.uf-links a{
+  display:block;
+  margin:8px 0;
+  color:#bbb;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.uf-links a:hover{
+  color:#d4af37;
+  transform:translateX(5px);
+}
+
+/* CONTACT (LAST COLUMN) */
+.uf-contact div{
+  margin:10px 0;
+  font-size:14px;
+}
+
+.uf-contact i{
+  color:#d4af37;
+  margin-right:10px;
+}
+
+/* BUTTON */
+.uf-btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 20px;
+  border:1px solid #d4af37;
+  border-radius:25px;
+  color:#d4af37;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.uf-btn:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+/* ===== EDGE SOCIAL LEFT ===== */
+.uf-social-left{
+  position:absolute;
+  left:10px;
+  top:50%;
+  transform:translateY(-50%);
+}
+
+.uf-social-left a{
+  display:block;
+  margin:12px 0;
+  color:#bbb;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.uf-social-left a:hover{
+  color:#d4af37;
+  transform:scale(1.2);
+}
+
+/* ===== EDGE SOCIAL RIGHT ===== */
+.uf-social-right{
+  position:absolute;
+  right:10px;
+  top:50%;
+  transform:translateY(-50%);
+}
+
+.uf-social-right a{
+  display:block;
+  margin:12px 0;
+  color:#bbb;
+  font-size:16px;
+  transition:0.3s;
+}
+
+.uf-social-right a:hover{
+  color:#d4af37;
+  transform:scale(1.2);
+}
+
+/* LINE */
+.uf-line{
+  margin:40px 0 20px;
+  height:1px;
+  background:rgba(255,255,255,0.1);
+}
+
+/* BOTTOM */
+.uf-bottom{
+  text-align:center;
+  color:#aaa;
+  font-size:13px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .uf-container{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .uf-social-left,
+  .uf-social-right{
+    position:static;
+    transform:none;
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+  }
+
+  .uf-social-left a,
+  .uf-social-right a{
+    margin:0 10px;
+  }
+}
+
+@media(max-width:500px){
+  .uf-container{
+    grid-template-columns:1fr;
+    text-align:center;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<footer class="unique-footer">
+
+  <div class="uf-container">
+
+    <!-- COLUMN 1 -->
+    <div class="uf-brand">
+      <h2>TECH<span>MAYON</span></h2>
+      <p>Premium real estate & digital solutions.</p>
+    </div>
+
+    <!-- COLUMN 2 -->
+    <div>
+      <div class="uf-title">Quick Links</div>
+      <div class="uf-links">
+          <a href="#home">HOME</a>
+      <a href="#about">ABOUT US</a>
+      <!-- <a href="services.html">SERVICES</a> -->
+      <a href="#properties">PROPERTIES</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#contact">CONTACT</a>
+      </div>
+    </div>
+
+    <!-- COLUMN 3 -->
+    <div>
+      <div class="uf-title">Services</div>
+      <div class="uf-links">
+        <a href="#">Buy Property</a>
+        <a href="#">Sell Property</a>
+        <a href="#">Investments</a>
+      </div>
+    </div>
+
+    <!-- COLUMN 4 (CONTACT) -->
+    <div>
+      <div class="uf-title">Contact</div>
+
+      <div class="uf-contact">
+        <div><i class="fas fa-map-marker-alt"></i> Coimbatore</div>
+        <div><i class="fas fa-envelope"></i> info@techmayon.com</div>
+        <div><i class="fas fa-phone"></i> +91 70948 58696</div>
+      </div>
+
+      <a href="#" class="uf-btn">Get a Quote</a>
+    </div>
+
+  </div>
+
+  <!-- SOCIAL LEFT -->
+  <div class="uf-social-left">
+    <a href="#"><i class="fab fa-facebook-f"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+  </div>
+
+  <!-- SOCIAL RIGHT -->
+  <div class="uf-social-right">
+    <a href="#"><i class="fab fa-youtube"></i></a>
+    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="uf-line"></div>
+
+  <div class="uf-bottom">
+    © 2026 Techmayon. All Rights Reserved
+  </div>
+
+</footer>
+
+</body>
+</html>
